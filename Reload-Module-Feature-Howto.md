@@ -8,7 +8,7 @@ This a quick how to use the the Restart Module feature for Blender addon.
 
 3. Open the addon python file in Sublime Text. 
 
-4. Make sure Blender is running and [SublimeBlender](https://github.com/svenfraeys/SublimeBlenderAddon) connection is open.
+4. Make sure Blender is running and [SublimeBlender](https://github.com/svenfraeys/SublimeBlenderAddon) connection is open. Refresh addons or restart Blender if necessary.
 
 5. Reload the addon from SublimeText with the command `Blender : Restart Module` by pressing `alt+shift+p`. Your addon should be now restarted in blender. It works with any file in the addon directory.
 
